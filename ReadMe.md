@@ -10,18 +10,21 @@
 ## 👨‍💻 About Me
 
 ```yaml
-degree: "B.Tech in Artificial Intelligence & Data Science, IIT Patna"
 latest project: LocalRAG — a 100% offline, privacy-first RAG system
 open source: Currently exploring and contributing
 competitive_programming: "Codeforces Expert · LeetCode Knight"
 fun_fact: "I ship faster with a cup of coffee and a terminal open"
 ```
 
-- 🎓 Pursuing a **B.Tech + MBA dual degree** in Artificial Intelligence & Data Science at **IIT Patna**, in collaboration with **IIM Bodh Gaya**
-- 🚀 I build end-to-end systems — from offline RAG pipelines in C++ to full-stack web apps in React/Next.js
-- 🧠 Deeply interested in **LLMs, retrieval systems, and applied ML**
-- 🏆 Active competitive programmer — **Codeforces Expert** and **LeetCode Knight**
-- 📫 Reach me at **realumangkhatri@gmail.com**
+🎓 Pursuing a **B.Tech in Artificial Intelligence & Data Science at **IIT Patna**
+<br>
+🚀 I build end-to-end systems — from offline RAG pipelines in C++ to full-stack web apps in React/Next.js
+<br>
+🧠 Deeply interested in **LLMs, retrieval systems, and applied ML**
+<br>
+🏆 Active competitive programmer — **Codeforces Expert** and **LeetCode Knight**
+<br>
+📫 Reach me at **realumangkhatri@gmail.com**
 
 <br/>
 
@@ -38,7 +41,7 @@ fun_fact: "I ship faster with a cup of coffee and a terminal open"
 
 **Backend & Real-time**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,firebase,socketio" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,firebase" />
 
 **Databases**
 
