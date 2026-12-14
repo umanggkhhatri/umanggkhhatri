@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=500&lines=AI+Engineer+%40+IIT+Patna;Codeforces+Expert+%E2%80%94+1796;LeetCode+Knight+%E2%80%94+1963;Full-Stack+Developer;Building+OpenSpline+%F0%9F%A4%96" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=500&lines=Building+OpenSpline;AI+Engineer;Codeforces+Expert+%E2%80%94+1796;LeetCode+Knight+%E2%80%94+1963;Full-Stack+Developer;Building+OpenSpline+%F0%9F%A4%96" alt="typing" />
 
 <br/>
 
